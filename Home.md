@@ -5,10 +5,11 @@
   开发人员  \
   项目管理人员  \
   测试人员  \
-  用户\
-#1.2范围  \
-该文档是借助于当前系统的逻辑模型导出目标系统的逻辑模型，解决整个项目系统的“做什么”的问题。在这里，对于开发技术并没有涉及，而主要是通过建立模型的方式来描述用户的需求，为客户、用户、开发方等不同参与方提供一个交流的渠道。  \
-# 1.3缩写说明  \
+  用户
+#1.2范围  
+该文档是借助于当前系统的逻辑模型导出目标系统的逻辑模型，解决整个项目系统的“做什么”的问题。在这里，对于开发技术并没有涉及，而主要是通过建立模型的方式来描述用户的需求，为客户、用户、开发方等不同参与方提供一个交流的渠道。  
+
+# 1.3缩写说明  
 cno	cname	description	college		status	 \		
 课程号	课程名	课程描述	开课学院	课程状态（未审核/审核)   \
 semester	cno	tno	capacity    classroom	start_week  \
@@ -21,7 +22,7 @@ sno	sname	sex	major	klass	come_year	grade	  \
 semester	sno	cno	tno		grade	  		\
 学期		学号	课程号	任课教师工号	课程成绩  \
 start_year	end_year	semester\
-起始学年	        终止学年	        学期号  \
+起始学年	        终止学年	        学期号  
 
 # 1.4术语定义  
 排课子系统： ClassScheduling  \
@@ -32,7 +33,8 @@ start_year	end_year	semester\
 
 成绩管理子系统： GradeManagement  \
 
-后台管理系统：BackstageManagement  \
+后台管理系统：BackstageManagement  
+
 # 1.5引用标准  
 无  \
 # 1.6参考资料  
@@ -45,4 +47,4 @@ start_year	end_year	semester\
 002				  \
 003				  \
 004				  \
-005				  \
+005				  
